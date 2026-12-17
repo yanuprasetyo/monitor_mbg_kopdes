@@ -1,5 +1,515 @@
 [
   {
+    "id": "03e513cba17a",
+    "title": "Zulhas Targetkan 20.000 KopDes Beroperasi Januari 2027 - Bisnis.com - Ekonomi",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWdCLWZGZzUyWWZKMk4zdTc2OUQtdlZYZE1TbjFaSmoxeC1vVzdFdVRMWk4xTGJMUjQzS3pfN0VUaW9kSy1EbzlnMFgxbW1lQ0Y4RVlkU2RWZkRMVEI3eGkyRTlWRW5KQVVHZ3BQbnhqc1EwbUUtczFOYm9rc25LSU4wN250UUx2LXVTbHhrUmFEQXRod3VHb1h5Y3dJeGhlWTdmczV1N24",
+    "source": "Bisnis.com - Ekonomi",
+    "pub_date": "2026-12-17T12:30:00+00:00",
+    "desc": "Zulhas Targetkan 20.000 KopDes Beroperasi Januari 2027&nbsp;&nbsp;Bisnis.com - Ekonomi",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "2e33abee6c59",
+    "title": "MBG Terus Berbenah, Manfaat Kian Terarah - investor.id",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVTVrUzVlRmRiazQwY0Y0VmUzTkZDaHZSc2VSeFE2Zi1uYWlXbjVWc1Y0X0lYM3BEVVkwckRxSGhQazNhMHh5WVNmemJsanUzSnZRUWtXOGRmbWpPRzl2VXRHQ1hzb1FFRHB0ZTk1dVN4UkhCM2pwcW1zb0plTFZUN21XMGp5QQ",
+    "source": "investor.id",
+    "pub_date": "2026-12-17T12:19:35+00:00",
+    "desc": "MBG Terus Berbenah, Manfaat Kian Terarah&nbsp;&nbsp;investor.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "fc6ed2053055",
+    "title": "37 Dapur MBG di Palu Bermasalah, Apa yang Terjadi? - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmU5bW9nbDhvMjBIS0Fqc01XWjFNcW12cEM1SWJLRGpkY01uaWR0RU50ZFpWMUJIb3dVaEFnNXdQRHhSQlpYNlBOUnVCV1JkajBKSF9IMzItWDJFWHdJUHNPNU1lTUp5SV9vTnhSRDJFanM4QlgwZ1k5M0llVkVFd3hEWUl1em10M1ZFSjRaaEdHcV93MUVvMjVrbUw2ckluZ2ZRRw",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T12:13:00+00:00",
+    "desc": "37 Dapur MBG di Palu Bermasalah, Apa yang Terjadi?&nbsp;&nbsp;Kompas.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "69d4eb6ee461",
+    "title": "Berlangsung Empat Hari, Diskoperindag Bungo Sukses Gelar Bimtek Pengurus Koperasi Merah Putih - Sidakpost.id",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlNYVERyRXdIN3NlenlNYkxWOWEwdWRLZEFiTy04WTl5bXY5UkVhS2g4bnhfVzNDalNJN0RFSjY3M1NiNDhRR0drNjJDckZSSHJ1bDFjYnBFeWNIUHhTWWdEeUc5c1hYcmcyWFVvYmhaNWNzVEdmYXkxaFZ3TU9xX1VvTTdFcnktS1BIV3lScW45QnBKNHhHYkxaSzRFN2dBa08tX0JnYzgtUzJLcGZQbGlhN2s",
+    "source": "Sidakpost.id",
+    "pub_date": "2026-12-17T12:11:02+00:00",
+    "desc": "Berlangsung Empat Hari, Diskoperindag Bungo Sukses Gelar Bimtek Pengurus Koperasi Merah Putih&nbsp;&nbsp;Sidakpost.id",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "f5536305c795",
+    "title": "Menjaga Kepercayaan Makan Bergizi Gratis - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFNPQ1JmOGk0YTJHSmQyVS10OG4wUl80VHhER1JLdHA3ZXV0VjdZUjF4cHJMVlNmSkVELUxVaWN1eU8tdWx6VmEwSlgwZXF4NXYwdTY5MklldW9OUmVDQ0JOVzVUdFVHbjRtMDBGbFpWcTRFUnFBWG41TFFNc3l2alhPZHQ1QjDSAYwBQVVfeXFMTllHOWVvY2gyNm1YYnp1aWptN080UnIwOFRoQlFZblpoenB5SVhreDJzZkFtTk1KTmZ6ZmlSOU5lZTJOeDVNOWdwSGItaTBoU2pqZExIek42czd6YXpZNWgzamNwb1pYOVJrQVRSQ3dLejEyd2FCQWdHdmhoS2wyQjBuRFFLbjlsQ09SNVQ",
+    "source": "detikNews",
+    "pub_date": "2026-12-17T12:09:11+00:00",
+    "desc": "Menjaga Kepercayaan Makan Bergizi Gratis&nbsp;&nbsp;detikNewsDeadline Besok! Mitra dan Dapur MBG Wajib Daftar Ulang, Ini Alasannya&nbsp;&nbsp;CNBC IndonesiaBGN Perketat Pengawasan MBG, Gaet UMKM untuk Perkuat Rantai Pasok&nbsp;&nbsp;CNN Indonesia",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "723de8bfc406",
+    "title": "Pemerintah Percepat Digitalisasi KDMP untuk Perkuat Transparansi dan Ekonomi Desa - lintastotabuan.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNS05OTJpOHM2bFFzbnlKVWI3Z0hkeFp2WTkzeWtvQkJCVW1tVzVWN1RoQW9fOGZlNWxfd2pRc0YxTHdPSlkwbHZfbm0yUVFtYjd3bENlN21scnBBTWExb0lHNk9EUzRabVV5TXhUWkRYNlVpQVhtblZmZUZ0VmhNTG9JblNaMHplcV96Z1EwdFQzX3hNTnZ6VVBjV2hIQU9lb2RBSDVqd1hReU9haWc",
+    "source": "lintastotabuan.com",
+    "pub_date": "2026-12-17T12:06:20+00:00",
+    "desc": "Pemerintah Percepat Digitalisasi KDMP untuk Perkuat Transparansi dan Ekonomi Desa&nbsp;&nbsp;lintastotabuan.com",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "44ce4a9463c5",
+    "title": "BGN Buka Pendaftaran Mitra MBG 2027, Ini Syarat dan Jadwalnya - idisnews.co.id",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEZBTVU1NEt6WFktRkdfMXBXOWdJb201dmktMEFjWmY4N2E2dHNRa3E2My1BMExNWE01SE96YWdmTnVSN19iYWN1UnVxWFVtNURMODN5eVFDdmIybkFDeGsteUJGdWZlSVNRYmRzSzdCU3JFSXFYSDRwRHBTZ1Vxa3hBQ3NyNTg4a21vZ0JGVVV1OFIz",
+    "source": "idisnews.co.id",
+    "pub_date": "2026-12-17T11:56:00+00:00",
+    "desc": "BGN Buka Pendaftaran Mitra MBG 2027, Ini Syarat dan Jadwalnya&nbsp;&nbsp;idisnews.co.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "ae1aeac25214",
+    "title": "Makan Bergizi Gratis: Niat Baik yang Perlu Dijaga - Kompasiana.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3FObVhyb2lVSUpBbWx5VGFMN0l1T0tJMEFfTHNROFJGRFlyRlVnUWVqVFFhS1g4Zm84S1ZiTDJUTnJVQWtBZU5DUkVSb1NVdDA5MWJlZXNtTTVYVnRDdFNwU0dzeE9TZVFrb3picnVLYmFnVldSVlJFWVB5UzhvOElCdVoyVW92OU50YXhhaVQ5ZXpmVm05aWI5Zm5uM0dXNm51LWhTcWlZdkh2aWd6M1RzZ1I5b1IwdVE",
+    "source": "Kompasiana.com",
+    "pub_date": "2026-12-17T11:06:55+00:00",
+    "desc": "Makan Bergizi Gratis: Niat Baik yang Perlu Dijaga&nbsp;&nbsp;Kompasiana.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "145027a11ba4",
+    "title": "Kades Pati Sebut Dana Desa Maksimal Rp 373 Juta - Peradaban.id",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xcXRib0k0eTlndXMwYi1XZXRkTGNfeXlUSW0tREUtQU9scTNwT2tiQU5FY2cxckJUVXZ5QmNLU1Vtak1JLVlLMjFKaWlucnFLdVZ3TlJtZVQ2ZGxEYXhN",
+    "source": "Peradaban.id",
+    "pub_date": "2026-12-17T11:01:13+00:00",
+    "desc": "Kades Pati Sebut Dana Desa Maksimal Rp 373 Juta&nbsp;&nbsp;Peradaban.id",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "289f04cd85ce",
+    "title": "Promosi lewat Flyer dan Medsos, KDMP di Boyolali Mengaku Bisa Dapat Rp 1,5 Juta Sehari - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXVFWjZqRDdPaEY1aU1OWHVpR0VOWHZIQzFwUXBNR21Nb0tWNEtTeERvMHhPdWdJTndVeFE0cEJMQkEyZVAyajZUYzZLOG1JcFlsMlE3T1BIaF9zRVUtTXNaUUlyZmktaEdrOFE0OWhobG5ieERrRXNaZXdqdHA0d2RGYTFHUXFPd1ktV3U4bkFzNXBGMVNEU2JPNHVIZFRUX3lZXy03S1pnUnh2SzJCVWFzemNHeTJxYVpDSEo5XzFuR0J1",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T10:44:00+00:00",
+    "desc": "Promosi lewat Flyer dan Medsos, KDMP di Boyolali Mengaku Bisa Dapat Rp 1,5 Juta Sehari&nbsp;&nbsp;Kompas.com",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "696cf48396eb",
+    "title": "Mendagri Jelaskan Statement Prabowo soal Duit Rp5 Miliar ke Desa: Gabungan MBG Sampai Sekolah Rakyat - Inilah.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVJzQ2xHNHRaNkVZWmc5UHFhOF91QXJYTUVzRVpUSXVVSFFzSHZTaEtkeVluay0zTEpqbUxRN3I5RmNObGhLMUp6QUd0Q19IZG1xSmpqNGkxNlZhTm01OWRQa2RKdHlZR1lmOGhtczdqeXpPeFBvTlNBY3k2aWItN0N4akl1UW80U1ZOZjJ6LTM0dm9nSkZvdXdSNVY0Uk9Jb1otU0Z6XzNMY1ZseGxtZWU3V1RQVEh5dVgtTm1yYw",
+    "source": "Inilah.com",
+    "pub_date": "2026-12-17T10:42:00+00:00",
+    "desc": "Mendagri Jelaskan Statement Prabowo soal Duit Rp5 Miliar ke Desa: Gabungan MBG Sampai Sekolah Rakyat&nbsp;&nbsp;Inilah.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "9813ec70bc83",
+    "title": "Sisa Makanan MBG Di Kudus Capai 50 Persen, Kapasitas Hingga Rasa Jadi Sorotan - Harian Muria",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkNheWhHYmswNzY0aDZXNTVGOFNWMlg5LXdIb1ZNbC1kY1FXb0hidEhJaW51RHY3WkxWX19Mb3EyemxMalZOWWdUV0NpMDZ1ZTNOVHl0b0gtektSXzFUZVRlbE95OFhJOUFab1BlVlFNd2xtb0JRSks0WFBYNHl3dk90V2hjRUdtb3ZvcGl2anJUTzB2eEliWDNXT3VpTzdZMVdtQ1ZxN3UzRTA",
+    "source": "Harian Muria",
+    "pub_date": "2026-12-17T10:37:23+00:00",
+    "desc": "Sisa Makanan MBG Di Kudus Capai 50 Persen, Kapasitas Hingga Rasa Jadi Sorotan&nbsp;&nbsp;Harian Muria",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "cfa552abc86b",
+    "title": "Di Tengah Kesibukan Merawat Anak, MBG Jadi Dukungan bagi Firda - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVFTQ0I4RzlnU0JzWUpqaDc4WnNmVGdEcWN5aTNlZElFMFBOMW5yYXNRQ2RGVWUzV3JFdzNfdHlFUHcwcEluc1lPRjA0cE5aOVYyOWNYUHh4MWoyT3ZncGI2bklLdEFHVExEOERNSjFyd19xQ2p4Z2pBazhqbXRiYi15enZCOWprVFQyOU5JZUxpeU5hZEZsNFRzeTV1TTJLbHFXOGxxUlVEcU11SWJtZmJ2emE",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T10:35:00+00:00",
+    "desc": "Di Tengah Kesibukan Merawat Anak, MBG Jadi Dukungan bagi Firda&nbsp;&nbsp;Kompas.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "da7390b0e8c7",
+    "title": "BGN Buka Pendaftaran SK Banper Program MBG 2027 - شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kc3ZKNGJvbWlaWWJGdTVwX1o1TGtHb1dCUkZ4T05sMGV5LTZZVl9HTVJWYl9FYko4OHdCQ1dDWTlDTjcxdlpxenVMcnZJN3Rudmhz",
+    "source": "شبكة تواصل الإخبارية",
+    "pub_date": "2026-12-17T10:27:34+00:00",
+    "desc": "BGN Buka Pendaftaran SK Banper Program MBG 2027&nbsp;&nbsp;شبكة تواصل الإخبارية",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "676e2df0a9fa",
+    "title": "Cegah Insiden Fatal Terulang, BGN Perketat Standar Mutu Bahan Baku MBG - iNews.ID",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTR5WlRGTWFDcnlKS1NxbWlSSHRvMjJrRjUwdkd0Y3Q4QWxPSzZaTXNKUGtYVlF3eVh3RnhUa3NJbEJyaDhibFJ2UzJMeG5DTlJXUVZZenFkU0stOUMzX1EwRXpvUmVIQVd2MWJmQlNvR1puaVM2NUFyeFM3NnZKNl9POFh3VzRNSDFCRGJBbWJna0pxYkpDLURNMFJkSFh2Z2VxZnFyTXVJM0IxTFHSAawBQVVfeXFMTkw4R2JWRWlnc1FyR0UtNkVJVGRPbnFvaWpXaG80b3JMWUNBZE5pWXFVQW5yRzJCMlBhQk05RF9fbExtOTlTU093eWJ4ekxmQUZzb1FreDFPRmUxVFpCOGo3TWRRLVp6NXdwLWNqbjRtaGJiMDlQbElDcmlNZ1dNYUI0UHZ1Q0Q3LTV3SDRXVVU5cmdWM1lVNzJrSUxpZGpVbmp2YkpJSE5LMjk0Uw",
+    "source": "iNews.ID",
+    "pub_date": "2026-12-17T10:23:50+00:00",
+    "desc": "Cegah Insiden Fatal Terulang, BGN Perketat Standar Mutu Bahan Baku MBG&nbsp;&nbsp;iNews.ID",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "cf566e3ab488",
+    "title": "Di Tengah Kesibukan Merawat Anak, MBG Menjadi Dukungan bagi Firda - VIVA.co.id",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjM4QkpoX2thOWVQQktvYWhMXzlXS2JTMzllN0RKVXc5X05IN250VFJYcnIyLVAxV1UyYlczb0w3N3pXTkZRamMwMVZCMWoxaFUwZnpYNzJOS2g3c0Jwel9Scm1JVXNDWFJZQmJuaUdLNFhNYWxiS1JaUE1UU1BHUV8tLTgwd3JBbnhNeFFqMUo2bHMzZ1BVQlM2X2t4ak9tTC1WU3dKU19nbGJBUloyT9IBtgFBVV95cUxNd0lMdEstWjJQa0w3MkVFajVFOUJvLS15V0tTVlltamlxalNBZDdlcmRLWGJlQ3I5bmsyNm4xZDB1c281eU40Wmkta1kybzZxd0VUdG93SGJzRWY1bXBsMmJpTWstbDVwWVBpS2FKOWZuSHJmdl9fYkdLMm1SNUlXUlY1QXZZSlNnXzBlTS1xd2FBOUlFOHlnXzJJOW55Y05RRkFjVHAyalBXQWUzR1pNUDNsNnFaZw",
+    "source": "VIVA.co.id",
+    "pub_date": "2026-12-17T10:18:31+00:00",
+    "desc": "Di Tengah Kesibukan Merawat Anak, MBG Menjadi Dukungan bagi Firda&nbsp;&nbsp;VIVA.co.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "0bcc17b5952e",
+    "title": "248 Manajer KDMP Boyolali Sudah Bertugas, Baru 220 Koperasi Beroperasi - Espos.id",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWR2TmtmOVNZZElfSlQyZFVGd2dGbjl2MWpqcHAxcl95dDJhYVQ4U1ROc0J5MEtzc2p1bkVuWFJwVHdrblFUNWNhZXJkUzZCRDN0R1IxZzRMS2ZmZF9xYWhaNjd5azNlWkJiX0NwYVNDY1YzSDNjckJheDBrOUd1S1NhOV9VdFhaZkJTaGM2VmRaYkhvSnBMOFp5ZTR3dF9XWlhtQ9IBqgFBVV95cUxQWGZVQ3NRSlFGclh4cWFUenp0emhkckJmX2d6LXRxV1ZvX3NtN3RHN1NwM25lYXgzcmZRV1NKNDlJNy05alN5bk4wbGNpVDMxcmlWWXlVTEtYcW9GQWpCanRpMHRBZFNUY3V0bWNlcU1ndmF3X3RudkVhUTI2Qmw2cmdPVkg1MkMwVlltZHcxRjhkMlQ0bDR5YnFNbWpIMnRrZFpDVmU4UktnQQ",
+    "source": "Espos.id",
+    "pub_date": "2026-12-17T10:18:23+00:00",
+    "desc": "248 Manajer KDMP Boyolali Sudah Bertugas, Baru 220 Koperasi Beroperasi&nbsp;&nbsp;Espos.id",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "3f5514076b38",
+    "title": "Di Tengah Merawat Anak dan Kehamilan, MBG Ringankan Beban Firda - RM.ID",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2c5czhvM1VrVWlMWUJueHhlQ2VwWkU4bDR0b19sSDdaTjlGNzh3ZlpnMDZsNnEwRWdra2NCSVctT0czdHNhbTZ5UEFDTVBDNkpSbllBeUVwTFFEcXNEelFpd1BmNkJNRFdiZEZORWQ5U1RRVEdOdDNZV09pU0ktR2lDc0N2TU43UnlMalZyUlQzTWN5WHlnNGdCb3o3QzUzY1JVaEc4WGhGV0p2S0lLdTFFdw",
+    "source": "RM.ID",
+    "pub_date": "2026-12-17T10:00:00+00:00",
+    "desc": "Di Tengah Merawat Anak dan Kehamilan, MBG Ringankan Beban Firda&nbsp;&nbsp;RM.ID",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "8a1ddd2dc442",
+    "title": "Jelang Evaluasi Kemendagri Januari 2027, Pemprov Riau Kebut Kesiapan Laporan MBG - LiputanOke.Com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNi1CbWtzcWd2ckd3el9Hb0pKQW8tTlVFYzBXRXpBTFJhRFRZOTlWRmowRDZwS3otLUpPRkl4Z0VDTzVTaDFNbFI4ZFJXTXcxdFkzaDdiU1F4ZWRybWFkWkV0aExVZ3VzMW1uNWE2TXJ4WHpUTEo4OTJjdGxFS1RrS3F5Z3ozYUx6VFJWSklPTjlXb3dnbjhvbDdFbDNZbnZRRGs0aFgwVTRZeHBheVJEQnNoLVAzUllPQk5Sc050X2hBMjducVBYVWEtamlXUdIBzAFBVV95cUxNaC1BZTRFaVJheVZnQk1RYU8xSEM2TS1vUlJfeUNSZ2drM1JKMExsdWJKbGlzdmxlVjdEUThTekc0bWt1ZDNib1oxbjNaSzYxZVJBSllqVHlSUVY4Z3J6aUhhTkJuWGVDYm8yUzN3RWQ0ZGdaTXJFVFFVZHBjZjRCQkZRdzV2dEFNSXllRm5tVjJ6M2RpOGs3YTRCa1d4WjV6R3Iyc2ZYS283ZTlqXzEtQ3UtaDZLMC1pR09td19jSl8yd2Jqb19yamVfOVQ",
+    "source": "LiputanOke.Com",
+    "pub_date": "2026-12-17T09:20:03+00:00",
+    "desc": "Jelang Evaluasi Kemendagri Januari 2027, Pemprov Riau Kebut Kesiapan Laporan MBG&nbsp;&nbsp;LiputanOke.Com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "08274f61b89f",
+    "title": "Dari Pangan Berkualitas hingga Ekonomi Lokal, Memahami Program MBG - IDN Times",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEhTTTluUk5helJPREpPeDJHOEZVN1FwSVVtQURjSDVsNWREZzRjdV9tY3JMREthRUxmMl9hb0VBUzRFRDNmVjk3TWQweTFOT0RjQzRTMVpDTHoybDNOeDZrcm1RWUpaR014RlJPZ3Y2QkxxUmNMN3BMSE9RQ0Zybi1sRldNcmtidW5V0gGQAUFVX3lxTE8xMlpfWHpJRWZYUURxQ0Y2VEpiTkhpaEFLSWVPT3ZZOWpUUTluRnhjSzF3c1MwUy14LWFacTRQLVlFOE54TDJWdTZmZE8tTy1jTTVZX1NaYlBDNzJNZXVCZE54R21xMXpMWG9oU1RWZjhzNk1vc3ZJVTR4emE0S3RXdmFiUGNOckVtUFczV09QOA",
+    "source": "IDN Times",
+    "pub_date": "2026-12-17T09:16:48+00:00",
+    "desc": "Dari Pangan Berkualitas hingga Ekonomi Lokal, Memahami Program MBG&nbsp;&nbsp;IDN Times",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "78237ea003ab",
+    "title": "Fakta-Fakta yang Terungkap dalam Sidang Perdana Dugaan Korupsi Pengadaan Motor Listrik BGN - Radar Purworejo",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnFPajhDemNOb2k0anhqVmJSQUFmanc1Q3duQ3lheF9uMHZOZ05BOXREUWpFYjJ4YjlFUVBqWnhVQzRQdTZLeldvOUdvd2RCZWNkanN0OTZoaWhJM1hvd09SRjBBMFJYVUJXSWJlUUhDb2IwRmVJeEV2XzBiTnV0blFObTZmNkU4dWM2N3V1dVRzbTNZN2k3R0psdmY4S3dfbWl6OEowVWE4bURPZ2dWX1pjVWllQ3dsOThMUjE2cjViX2h2MTlsSXNFWXZxSG5nRjRWRk1pOVPSAd4BQVVfeXFMTm9jX1FkZEcyUG1mVWRBYzBqeFktMDV0MFFIdVdMUlpRLXVtMGZUR2ZXM281TDhZQ0NGZVUxN09aQS1DeTFMNVRfMW9tVHp4WEZObFQ2NkY1dWU1N21GMTdBUExLUzd2UEdiTXVVS3NXamJoWHQ3R0QxMFBHaGpVeU9XdVZVd292Q045bzc4dHJDTXA2SkEwcnZKUjlvbG82UzJsd0liNnp2SE1PNm90SURJU25WTkN4TENITmdfcWMzTHpTb005N203dkFuWFN1WWxNZ1JKTHBjeWdJeFVR",
+    "source": "Radar Purworejo",
+    "pub_date": "2026-12-17T09:12:43+00:00",
+    "desc": "Fakta-Fakta yang Terungkap dalam Sidang Perdana Dugaan Korupsi Pengadaan Motor Listrik BGN&nbsp;&nbsp;Radar Purworejo",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "0e01f582d1eb",
+    "title": "Legislator Desak BGN Percepat Layanan MBG di Daerah 3T dan Aktivasi Dapur - Aktual.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXppMzF6SW03clN0RVBYZDczZ3lqOHM3MVRQWjV1U1VHZy1KcVJsVDVIMm1hVkFDVERDM1hqTHlhUTNyZXVEeWZHbGJOZHkzLXlwNTU4SjhYVGxYTGtjZEpRNDY1YUE0dVlwREFqT0pKTzhwcklzdTd4Q2tLSzFfN0Nya182eXlhNlNqRGg3VzlqTmRrbVpxMQ",
+    "source": "Aktual.com",
+    "pub_date": "2026-12-17T09:00:19+00:00",
+    "desc": "Legislator Desak BGN Percepat Layanan MBG di Daerah 3T dan Aktivasi Dapur&nbsp;&nbsp;Aktual.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "5bf1b6167271",
+    "title": "Program MBG di Kota Blitar Ikut Libur Selama Liburan Sekolah Akhir Semester - Suryamalang.com",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdVNlbV93Q2FVNlpsbi02dWg4M3h3Z3FmU3ljWFhfSmhtRWp0ODRIYnplR2d6blVLMXg2R0dVaXZJTUs2amtUYU9SUjU2U3BfdEJrZzJod01FcHBwbjNMUHVDaTJUTExnc3Roc00wWUNTTFRiVExXVnp6d3lPRndaZXhjNWVzSlVrWTNCcnNwNTZzWFhSY3BralhoM0hNR3RteWNtNWRVem91cGVmXzNTejYtcUV6eWhuUHJVay1qNTQwSTlNQnUw",
+    "source": "Suryamalang.com",
+    "pub_date": "2026-12-17T08:57:52+00:00",
+    "desc": "Program MBG di Kota Blitar Ikut Libur Selama Liburan Sekolah Akhir Semester&nbsp;&nbsp;Suryamalang.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "76acee1fe27c",
+    "title": "SIDANG PERDANA GUGATAN PMH LAHAN KDMP NUNUK DIGELAR, TURUT TERGUGAT TAK HADIR - PORTAL BMR",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWE45SWR2ZGRhQU5fNVY4TUNFNzhzNHJVbGtjbDFlM0J3eWpuR0d4WXJyZ1gweWpORUNPendpb2FkZ0p5OXA5RUlKenJ0R2stNEJQU2hCSkxtM1RobnNPRGZOUkJjMWo2ckxIR0xsQW1JdzlKTTFPLUhrVzNRZWNfcWlKR09TNnREYUJzZ2pCRW00c0YwazhjOUhWVmxjZHdDdE16T2RnLUlUdHFrTGQwUA",
+    "source": "PORTAL BMR",
+    "pub_date": "2026-12-17T08:47:15+00:00",
+    "desc": "SIDANG PERDANA GUGATAN PMH LAHAN KDMP NUNUK DIGELAR, TURUT TERGUGAT TAK HADIR&nbsp;&nbsp;PORTAL BMR",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "25f2f277b975",
+    "title": "Perluas Jangkauan MBG, Pemkot Solo Hadirkan Etalase SPPG hingga Menu Prasmanan - SINDOnews Daerah",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcW5sYi03NUNPY2c2RlBvcFN4RHROTUFhN3RLNXlWN3VFSC1rNVplZ1Y4WkppM3ZBX09ESk03R0hOSDBiUXd6MjlINlBZcFN3TkZDbVBUYjZFR3M5b205d0VGd1BRWHZxc2h3MTBzM1pIdW1nVlR4N280X3lUSGpTaUp2VlI1REVyT3U5OUF0M1Bsd3JGUjNQbGZjRnpucEQ5eFU3VV9RN3pfQm9TcmRqRjQzV2o1aV9IcTZrMDViYlE1NlhmWV8wSkJFYmgzSGfSAdQBQVVfeXFMTV9CbWhvRVhYSzlqSDZoTmNvcnNXeUFieGR5RUx6eU1mZ19CeGprOGRWd0VVbnd5RWZuWVJVR2stWWVoVzQ2UmtYejFtMEozTENXWUF2WGpQMWI2UEFINl9FemFtdm1RbWtDLU93V1I2aDFtVWpsSWxTS2tBTWNfTzBqNUdHZ3N6VG1UYjJ6QnNEN1pfYVprWmF3SkpYM0ptcVZfSnA5aU1FVmRONU8xeEcxWmtfdDNHZXlWa3dZanhaR2ZPZ2VCRXk0OFlGVUlkQnhka1Y",
+    "source": "SINDOnews Daerah",
+    "pub_date": "2026-12-17T08:46:54+00:00",
+    "desc": "Perluas Jangkauan MBG, Pemkot Solo Hadirkan Etalase SPPG hingga Menu Prasmanan&nbsp;&nbsp;SINDOnews Daerah",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "d2a5aa42ec9e",
+    "title": "Deadline Besok! Mitra dan Dapur MBG Wajib Daftar Ulang, Ini Alasannya - CNBC Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVEwtQVFsMXJEWkFTTjFPUkxBRFhrNTZBclFCWjJPQS15WWVwdW9lQWpZb0M1Znl4YU1YSXdoczNEdlNXVjlaTzlBRzBDVnJQYW04TVlnUTRiUEJkNWxiVVR4dE55SGZTRnNTT0JUdWFaakotcWhFTzlBRi00UXBmVE40S0hkMmlLVWNMZFotcmgzbXVuZzZub3kwT1NpQzlPZ1NQV21IVHowMzdhSk4tci1HbndjMkN1UllQd2pGVlYxMTZk0gHKAUFVX3lxTFB3WDNkZDVFYTBaRUJnUC1ISE5VWFNuQ0xvU1RveDhlczl5Qzl5WmxrM1FUVmRKRUJZTUNSdGhlRUdieEw5bFN1M2RUdThzcURoLWVVX09EZ0ZLc3l4OHM5Zm53TW82VzNCNFJKaVhFbmlCR2xBdEFZQzZ6ZTF5Y2JTdkw0bnNTSUdzTjJxMU1kSmNGRmtqT1R1cHRUQmNyMGN1TzZXQ2k2RnB1VE5FYWp5SWJwZUtma2dhbFAtVEVfRlRhQkZ4N1NkQUE",
+    "source": "CNBC Indonesia",
+    "pub_date": "2026-12-17T08:35:00+00:00",
+    "desc": "Deadline Besok! Mitra dan Dapur MBG Wajib Daftar Ulang, Ini Alasannya&nbsp;&nbsp;CNBC Indonesia",
+    "topic": "sppg",
+    "topic_label": "SPPG"
+  },
+  {
+    "id": "b7954a0840fe",
+    "title": "HSI Soroti Peluang MBG dan Koperasi Merah Putih Dongkrak Ekonomi Desa - Bela Rakyat",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0FaNjdua09Bc0VjOWExSENYUkJ4ZGl4ejdzLTdmaWY1TmRReUFyOXV0TzVwMkJKbHN4R3hKSHZzRDRYRWYzTHRoaVNHQU45SHF4MDlGM01lTHIxeERab2h3dndENHZYWHgwRmlkTTdFaHpuLWF5SzVOQ1I2RG82TXRId1F4a3dtMnN6SDJub3d1Umlrc0pEVQ",
+    "source": "Bela Rakyat",
+    "pub_date": "2026-12-17T08:33:35+00:00",
+    "desc": "HSI Soroti Peluang MBG dan Koperasi Merah Putih Dongkrak Ekonomi Desa&nbsp;&nbsp;Bela Rakyat",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "7e985aee6159",
+    "title": "Pengawas dan Pengurus KDMP Kecamatan Negara Batin Di Latih - radar way kanan",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEtmZGstclNoWWxMUHUwXzBPUWo0QnBUTHVHT3ZvNkJGZHpQTHFUdHZYRGVYdnVpc2ROR3FaWlNucHpCZF9QNjBZTlozQjFoNWxXaC05M0xXa3N4UkZzTUZSUDRFWGs5cHpWYnVEV21XQ0pQZ1NVNjlPeGFDNWdUUjVUc3RhNFFVa0ZMV3V3",
+    "source": "radar way kanan",
+    "pub_date": "2026-12-17T08:29:55+00:00",
+    "desc": "Pengawas dan Pengurus KDMP Kecamatan Negara Batin Di Latih&nbsp;&nbsp;radar way kanan",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "6bed19aaa3fa",
+    "title": "Muh. Haris Desak BGN Percepat Layanan MBG di Daerah 3T dan Aktivasi Dapur - Fraksi PKS",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemo4ZU9ULUxYUHl6MGZzY212enh5YVBfNWxMdmY5SWlBREJBaVZ3d3hNR0pQZzB0al8xZV9LQTJILVhKMlN1NWFncUszX2FGbTN1QVZXTi1yTG5QT0FLYVRSVFVwX295aWFHN3BUZExLZW1BZlVCUm81MzE2YmM0QW9ZTG1KelZGdWJNR1RsZTdfY0JlT2VHeVZUQUdOcTBRTmRwVWR3alpxZw",
+    "source": "Fraksi PKS",
+    "pub_date": "2026-12-17T08:14:26+00:00",
+    "desc": "Muh. Haris Desak BGN Percepat Layanan MBG di Daerah 3T dan Aktivasi Dapur&nbsp;&nbsp;Fraksi PKS",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "2b3dfb42ee14",
+    "title": "Pemkot Surakarta Perluas Jangkauan MBG ke 5 Kecamatan - republika.co.id",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzZjYk12RmZVYmtBdVVRbTlYencwVGNZbnQtWDNycmxLTGFwRkhINUpIZ2JHYnFoU3YxaU1EVk90cV9lY0h0azlNZ2hxWXVhTExnUHBIVUFwZTRFbEdaZWtXZHJtWHM3NDF0RWMzaC13WXBjZ0F5dnI4amNEbnA4a1QyZDBBNjVDUXlKdldwdk9nUlVQMlBtekx1N3NIb1NIU09CYw",
+    "source": "republika.co.id",
+    "pub_date": "2026-12-17T08:14:00+00:00",
+    "desc": "Pemkot Surakarta Perluas Jangkauan MBG ke 5 Kecamatan&nbsp;&nbsp;republika.co.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "1fce95cb8f08",
+    "title": "Bukan Efek Listyo Sigit, JPPI Justru Peringatkan Puncak Keracunan MBG Baru Akan Terjadi di Bulan Ini - New Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVZMbXNpV2tnNFJtblVxclhFajNpaFE5ZFNoanludFNhQXZCemNrODF2bmhIejdhMDVIRjUyQm44S3EwamgxTHE2Q3JKMGt6TjltYzh0enEyUDBZcDNRZF9pYmlYYW9YZXNqY1R3ampZSi05Q1RlYjk3VVhwQTEtZ2dBVkVya3dNZFdPOHJmc0d2SUhhMmxubHFRQ1hJdno5Ymk5Tms5Z2Y3ZXBPdGo5eWNiNjhQSGdfOGFqNFgzQWhLZ0x3bEhDaURBZFU3UFBOdW4tNXI1QUFyZk0",
+    "source": "New Indonesia",
+    "pub_date": "2026-12-17T07:52:30+00:00",
+    "desc": "Bukan Efek Listyo Sigit, JPPI Justru Peringatkan Puncak Keracunan MBG Baru Akan Terjadi di Bulan Ini&nbsp;&nbsp;New Indonesia",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "c2372169500e",
+    "title": "Datangi Sekolah, BGN Ajak Siswa Penerima MBG Pahami Isi Piringku - CNBC Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGREaEEtV1R2TnJHMVpnQm9DZlZFVkdQSjduTzExTXc0TmxJaWlicUtOdDUza0pSNEtMMWh6Q3pyU0lBSVJyMWZNbXhhMDhmSVR2MjE2aHZDUHVWQ3lfbE4xTEMwUER1ZUY2RkdfUU9mNWRfQkFuYVF3WWotYkt6TVhVM3BIM1dBM1FIdVB0eXAxeU9VTTdVdHhLUzZUX015YXBiUHdnNzlTMWhCZmlaQ1V6TUxMZ0R0OGRXaGhJVdIBxAFBVV95cUxPMjlvXzhBZUpfbFBvN2hDMGNuZ1RVU0RMNF9maXBMODdIaHZ4Z2xhdmNtbFZ6WkdVc2d0djlNRzd2dkVWam5pOFhXck9CYXRJOWdLTDVWNExDX0E1WElTeWRvVVZPbHFnNDI1eUFrMnFfZTVuREVqTkZta01lNURrZFpRcGk1S0VpVWt4NjZLdVJVZlplSnRRaUY3WEJ6YmpjX0xjSEJweDMwZ3BzSTB0TzRDMm51TW10Y0RNYkhmS3RNb3Rn",
+    "source": "CNBC Indonesia",
+    "pub_date": "2026-12-17T07:47:10+00:00",
+    "desc": "Datangi Sekolah, BGN Ajak Siswa Penerima MBG Pahami Isi Piringku&nbsp;&nbsp;CNBC Indonesia",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "7c16149b82fc",
+    "title": "Pemkot Solo Perluas Layanan MBG, Transparansi Dapur Jadi Fokus - BeritaSatu.com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRmUzbHpSWE9sdXZpemlyWGJ4UjVLdXUzUjhVMUFYWTZldEQwYThaWHAxSm1WMThOWGZOdmZVSlphbnVRejNadXhicG4zR0FGWnhoYVJieUpRdWxfX1hJQkJpOFpYUW1JYlhqZHZ4UTQzSm5WQmJ0ZEtRbHczU2hRZ05yeVA3N29FNHFUTks5bXpfRTA4SUJTQnR3eWRFMnIwVE0xMWJB",
+    "source": "BeritaSatu.com",
+    "pub_date": "2026-12-17T07:45:00+00:00",
+    "desc": "Pemkot Solo Perluas Layanan MBG, Transparansi Dapur Jadi Fokus&nbsp;&nbsp;BeritaSatu.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "c1bf38be9e67",
+    "title": "Pemprov Riau Minta Pemkab/Pemko Lakukan Visitasi Program MBG di Tengah Keterbatasan Anggaran - Riauin.com",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWWxNMF9XUFBDUF9waHZJR3E4aGFsQ3hFNGFJcmV3OEt5ai02d3JtNUc4NkcyaE9FODZxRnMwZktaSGtzdHRCdy1Na0pIcHU3aktVTWdOd3BzS2RTdGRUcDBtcFNOUUdWM1p5Z25ueTZCX2hQR2laRnI2enlXYjNhVE13ckJUT3ZjOWQ4WHRrVXo2RVlLbnZWNUxsS2hsMjJXXzhRcWwwSmc5STRjRTNhZUdXVklrcXlkZWVBd29NM2hCUjN1cEJSN0QwOF9MUmlKS3gwMjVBeXLSAd4BQVVfeXFMTk9SMHZlbnFFMHpETjRpTFhCN1BsSG5tVURmVTMzNEIzRzg0aXdMSzZYekN6NVRLZjJTT2JWcEw3TUhYZC1PWU5iLU9JN2FqdDVrUUZ5YjEtTUdFbmt2WlpiSndyWWVnRWxwdEo2WGU2SjRvRFJEUEhobWRKNmtKcE45VmwwWDAtYVRmV1JseUZNX2VHX2UxN0VYOEkwallLdi1RSVRMem5pMlZaamloVmk2cFJrM29kTFJBS3hvVHA1OWJpd25oelNWT3JvTFJ1TTFrVHJnTkdoQm9qTV9B",
+    "source": "Riauin.com",
+    "pub_date": "2026-12-17T07:43:17+00:00",
+    "desc": "Pemprov Riau Minta Pemkab/Pemko Lakukan Visitasi Program MBG di Tengah Keterbatasan Anggaran&nbsp;&nbsp;Riauin.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "e94b235bcb42",
+    "title": "Polemik Dana Desa Rp5 Miliar Setahun, Tito Akui Anggaran Dipangkas: Hampir Separuh Hitungan Pemerintah Ternyata dari MBG - AFU.id",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdDhWM3p2eWtoSWEzbE1mVnhOTDFJdC1xTkdOeF9mVWIwY3lnMGxxcTdnWnl3NDhzekFJYWhpbTQtcjdmZG81V1ZJWGNmUUhDbWRsT0FSQVVHTXo2TDFUWjNFWkpLNk0yRTUzZzd5Nk1Zb1lnMjRLcDY3azcyTFF1ZVVoMlgxa3NfZGNid0NnM09fQWZ6RWFHZVMyRnN3ODhXSXJHSUJiV1JvZDBzX191YVE3NDdXZnZNZkdQa3J4R0dNSDV2RlltdG9pT2xRMHJMek83QS0tWFBDUQ",
+    "source": "AFU.id",
+    "pub_date": "2026-12-17T07:42:18+00:00",
+    "desc": "Polemik Dana Desa Rp5 Miliar Setahun, Tito Akui Anggaran Dipangkas: Hampir Separuh Hitungan Pemerintah Ternyata dari MBG&nbsp;&nbsp;AFU.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "0e67a4d48011",
+    "title": "Ikuti Aturan Baru MBG 2.0, SPPG Polresta Kendari Patok Biaya Operasional Maksimal Rp3.000 per Porsi - NusantaraTV",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmJ4SkU4dUl4dTZzUHc0R0VpWXI1dDhqeFU2Y29STEs5UjVQMmtiWXd4LU9FWUgxb2hpaDlfd3RERGJlWUNOR183blBBcFM5TEFuN1lBUDZWXzNOVjVPTGpnUnhrd21iZ3QwLUtyZ2pkbU8xRDdmNEpqLXRZeGttVVF0S2pLZVhtcGFOMlhDZ3Y3VTNOTkhlUkc2SkRKNjlUSW5VdkE4a056aC1ydVBuejRta0UzREpDYmRjSGFWYllEME95dmFEdA",
+    "source": "NusantaraTV",
+    "pub_date": "2026-12-17T07:40:42+00:00",
+    "desc": "Ikuti Aturan Baru MBG 2.0, SPPG Polresta Kendari Patok Biaya Operasional Maksimal Rp3.000 per Porsi&nbsp;&nbsp;NusantaraTV",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "5dc8f64b3a42",
+    "title": "Penerapan Uji Coba MBG Prasmanan di SMPN 6 Bogor - jurnas.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVU9Lc2N1UTBhSlI2UnNNazFKcGtXTjRwLU84cldQZjdZRWl1TFhKRFVBdGRVYkF6WUFsQi1oeTNGYXhWczNEejF4OC0tOW13QUMxYmVYaDJXbHdXdi1JRlNid0t2NmZZcFJ5SHBYN2toSzdvWXNNZzNiMVFnaTJVYnIzWmRmNDg0ZmlpbjY5ZXNsUndPNm1jMg",
+    "source": "jurnas.com",
+    "pub_date": "2026-12-17T07:35:00+00:00",
+    "desc": "Penerapan Uji Coba MBG Prasmanan di SMPN 6 Bogor&nbsp;&nbsp;jurnas.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "6bc1740469c6",
+    "title": "Pemkab Sigi tuntaskan pembangunan 37 KDMP di 11 kecamatan - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjZ0WkZiVE9leTVMZkRORDkzMi1BQXdtVV9DX3dDb25DOTJFX3JNXzMtVXltOXZHN3REaVNLYVplbEVobS1pMUN6bXgtOUNrbi05OE4tT1oyQUgtcEQ5RGprV2RxdzlFX0pxeUV6cl9scm1BMldoc3QzeGdlZlpDbGtHVWQtcWF0MGx1bS1ZTTN2LTVzNEtrYXFxVVNUTllj0gGjAUFVX3lxTE1vM2pzLXpZOFZEcnVUTzE0OWFtUHBEN2Noc1MzRTVIeEdrNGl6WU93OVJ1SWYyTEo5alFlQjA1ZFdUczBNSDlIbXE3SExTMFFib3ZjQzB4aWJoQzVsaXpNODNaYTdqdi1JcnotMGx1UEhMcndFSWhtdEtkVTZfS1dxdmJwWEo0V1V5N05SWGtYOTNiSjlKT1cwNG4yNGVJMTJKY2c",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-17T06:37:43+00:00",
+    "desc": "Pemkab Sigi tuntaskan pembangunan 37 KDMP di 11 kecamatan&nbsp;&nbsp;ANTARA News",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "f7454c05aa8c",
+    "title": "Gerai Kopdes Mulai Beroperasi, Pengurus Masih Pertanyakan Kejelasan Kebijakan - JTV Madiun",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wc1hMcEFwODNER3VPM3lBZ01DeUF1YjhaYy1CUXRpV3FCZHdOZ3lnOEk0M3A0dlJvYnE0NzZrWm5mbnV5",
+    "source": "JTV Madiun",
+    "pub_date": "2026-12-17T06:34:49+00:00",
+    "desc": "Gerai Kopdes Mulai Beroperasi, Pengurus Masih Pertanyakan Kejelasan Kebijakan&nbsp;&nbsp;JTV Madiun",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "6e3fdec73513",
+    "title": "Video: Naik 6,45%, Anggaran MBG di APBN 2027 Jadi Rp232 Triliun - CNBC Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFBIRG03QTdydlZ4N0FBZk5RQWlmU3REVEJzck9HYVk3c3NCM2ZLc3J6M21Rc3lIdWVDeFkza2g5RXBVYjNueXd4S3h0U3QzTXNDZU5pM2lLVTh0SzU3b09veDk3Ukc3NnZfZ2tvZFg5LURiMDVDSHgzUHBNajNHS3o2YkdPdm9sVGNNUFdNQU9yZzZvVklONUhZWmpENlJSMWZELVFQbHYxMlo2NkFDZldyY013TWVsUkE",
+    "source": "CNBC Indonesia",
+    "pub_date": "2026-12-17T06:30:25+00:00",
+    "desc": "Video: Naik 6,45%, Anggaran MBG di APBN 2027 Jadi Rp232 Triliun&nbsp;&nbsp;CNBC Indonesia",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "86bbda518f8f",
+    "title": "Dana Desa Tuban Menyusut, Pembangunan Infrastruktur Terancam Tertunda - kabartuban.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFBMQnZpdG5rb0tmS1U3V0NNU2xxT2gxY2ZuTHJuOXRqbEZBZDk5M3JQeDI2c3d4Rm9vaXotWWxzSDJVMDFIbDZOaExCSUMteXVaSXBBQXlIUmlSaGplcUNvS2xSSmdKY04zTFhJbXpENFZWRkFVT2ktcU9BMWx0dVBRTXFzMmlEMk1qSy1RU1E4M09xOVllSGNMck4tdw",
+    "source": "kabartuban.com",
+    "pub_date": "2026-12-17T06:20:32+00:00",
+    "desc": "Dana Desa Tuban Menyusut, Pembangunan Infrastruktur Terancam Tertunda&nbsp;&nbsp;kabartuban.com",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "2465b1319770",
+    "title": "Tak Hanya Buru Buronan, Jamintel Reda Kawal Real Time Dana Desa dan Program MBG - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUxHR0dXVkdNemRHbWR3VWt0SGUwTzV5OFhEQ3JLbzRXVDF1SnFaQWtZc2tkREMwdkdJYko3R28tdWh5cHg5eHNDNl9HWE11NUZYY0N5STlkQjNsMlduUlJ2MkU5X0g1SjYzNU9DZmZDVmtWQWFaR3RsSGx5ZGViUXF5YkhnV0Jmd0dack1OcFo1anFFZmF3b3hNUFcwc3NkOWZBcmU3UkZ3NFhxVHVKWVZnaVNHN0o1TlHSAb8BQVVfeXFMT0hiQlFMdTBzdUJSZzczc3Ztdl9Ua3Y0ZFRsM1ptU0ZVbThvbkpqbWFQOUpXTGtfYmItaDFBMUhqTThwbWJTMHdJT014ZFVIdHZkM09rc25WWDEwd3N5T2JWekpyYU5GaVlldGcxbjV0Mmd3d0VmTGhDbFd5WGw0MF9qQkhDVEtua3U2T0Rqb3YzLTR3SnpzUmwxaVlKSGgtQ25meWppNUFyU2Uxa1A2c0NXdnFrZU5SczhoTjFXNVU",
+    "source": "detikNews",
+    "pub_date": "2026-12-17T06:15:40+00:00",
+    "desc": "Tak Hanya Buru Buronan, Jamintel Reda Kawal Real Time Dana Desa dan Program MBG&nbsp;&nbsp;detikNews",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "bc269720fdc8",
+    "title": "Jaksa Bongkar Awal Mula Bos PT YAT Masuk Proyek Motor Listrik MBG - VIVA.co.id",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnpOeTUtb19td0oxSlJMMS1ZM1Ixb2JCTF8tS1BvTl9DQU1mN0VSQ0FLTDNOVW04UTFxbnJQSHk3b3V5bUVQQTFFS3dKLXp2OGtMOGVac2lFUXdQaUMyaXpUOF9FeFVFNHExZVdlNERnZ2pFd0Y1dWgxdEdHN2kzYUtSVV9YeEp0aTdZOXpBYlZCMHA1OG5RWlNBRHRieDVYYWdpbjJJb3JncDJFYTBqWDFB0gG3AUFVX3lxTE9kX0lmbTJlQzVMWC1SaVJfSkVtenN1TFVQaW1KWGFNTEhjZDRXRHNEUHBNeFdiNHN1cnZfV09NZUJmMDN1REJZS1gwOHpsQlNjRm94anhlMjFKcGd4ZVIwX1p4bElnRHh4X2pXbklYaW1hS3p1LWxrZ2w3d1BjeDhNSmRreTk3M0J2eGhvV0oyclBPVUhDTWQwczJTdVRZRWJnSElqVHV3RV9tV2FnWWJERkJZQVFmNA",
+    "source": "VIVA.co.id",
+    "pub_date": "2026-12-17T06:15:35+00:00",
+    "desc": "Jaksa Bongkar Awal Mula Bos PT YAT Masuk Proyek Motor Listrik MBG&nbsp;&nbsp;VIVA.co.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "d48be117775a",
+    "title": "Implementasi MBG dan KDMP Dinilai Dapat Menggerakkan Pembangunan Desa - MetroTVNews.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnpjUms0bVA5YzdYaThpb3dWSmt1Wm4zQ0xpbUdTNzM4VVI5ei1uSS1zM2pwa05rMFc3S0xfZ1hhXzN1dHdlTllJWVU5MlI1aWk0ZlRCcUhqYmVBNjNsSjdMd2lrUUdVT1RReG5Gc2tSbVdya3Nldm11MERzOTRmc0NvUnlNcGt0bUVBcVNLdlZ4UmVrdnJYMjB2SUFKWmhPakVtU0QxMlhBSkMyVS1yQg",
+    "source": "MetroTVNews.com",
+    "pub_date": "2026-12-17T06:05:18+00:00",
+    "desc": "Implementasi MBG dan KDMP Dinilai Dapat Menggerakkan Pembangunan Desa&nbsp;&nbsp;MetroTVNews.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "b58421bcddf8",
+    "title": "Pemprov Riau Matangkan Kesiapan Pelaporan dan Evaluasi MBG - Media Center Riau",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0JnQlNKVFhmOUYtRm9yajJ4dEh6dWtKWlZEVmRTaUhzMlYxM1BJME5ka2xZd19mZEU4YVNQY0NxdnpEZEUxMS1WaGpMUUw5dGpIUHJ2WVdpZnFQaU9tVkswekFxRDRsdXRQeURxSUt0Z1hqR1k1TEtSaHNmaXVTY0gzMjRTT3EwY1RsZFV5eXpXM3cwZ1VpMk9BUUJMMVlraGlWWl9TRQ",
+    "source": "Media Center Riau",
+    "pub_date": "2026-12-17T06:02:00+00:00",
+    "desc": "Pemprov Riau Matangkan Kesiapan Pelaporan dan Evaluasi MBG&nbsp;&nbsp;Media Center Riau",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "a27233e9408c",
+    "title": "Kejagung Periksa Rekan Dadan Hindayana dalam Kasus Korupsi CCTV MBG - RM.ID",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXVodDQ2dWtWcUFZejl2c1l5YUJOemJETTBweExrWVZXT2puWlcxYUZ3anRBanhyQk1oR1l5WmtpUUh6V2dVTFMtS0JaVHZITGRZdzVrcDNvd1dSYmxGNnI5a29tOW1lZmdtODFPdl9XUWV2Yk1rSXJRc2pzUExXSHJCSVVKSUNlRmFTT1BpMEh2SjhHems2Nm51WndlVW8yckthNHV1enlZWEg0MGc",
+    "source": "RM.ID",
+    "pub_date": "2026-12-17T05:36:00+00:00",
+    "desc": "Kejagung Periksa Rekan Dadan Hindayana dalam Kasus Korupsi CCTV MBG&nbsp;&nbsp;RM.ID",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "712d6a219465",
+    "title": "Yayasan dan Mitra MBG Wajib Daftar Ulang di BGN Paling Lambat Besok (18/12) - Bisnis.com - Ekonomi",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPazR4ZFlGOFc5cnF6cEd4SjJDOS1mT0pWQmtWMXVMNmNWMHRfWWduWGtPMUZIaFFRYjZWSkVjZjdITmFmREVUeEtjVGkxMW5EdEh5cmR6VkJUblhTOWM2QXR2SC1ETlhyUUxTZ1pZV002THptMDVmQi0yaVJIUmxEbXBtNzNfNmRhTFI1RUlvcHZaQnhyTmNNWGN5aDJobTZnOFBFR2doVERmVHNmZmZ3QmwwQjRCZzk4cnpYb0d1MF91UQ",
+    "source": "Bisnis.com - Ekonomi",
+    "pub_date": "2026-12-17T05:33:52+00:00",
+    "desc": "Yayasan dan Mitra MBG Wajib Daftar Ulang di BGN Paling Lambat Besok (18/12)&nbsp;&nbsp;Bisnis.com - Ekonomi",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "f4694af862c7",
+    "title": "LPEM UI Soroti MBG dan Koperasi Merah Putih, Ruang Fiskal Daerah Kian Terbatas - Telusur.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUk9FY3d1dnZDS0d6TUt6UW5aNEs3blRhTWNkYTdYU0YxRFhmc2xTazl1TF9GaVBFYnhDeWs0RDF2RnhYZEhveVRSZ3Vsckg4NzR5MGNEQjhXdzhWNmo0c2dFWG9uRGd4c1RWVGF3T0s5WlNWSW82SnRZekM3dkVpZHlGb29FSHNTdllBX2p3cFgtRUc0V0NjR3Rha21sNllPSWxyMUtKZnE",
+    "source": "Telusur.co.id",
+    "pub_date": "2026-12-17T05:30:22+00:00",
+    "desc": "LPEM UI Soroti MBG dan Koperasi Merah Putih, Ruang Fiskal Daerah Kian Terbatas&nbsp;&nbsp;Telusur.co.id",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "cbdf3c3b2c8b",
+    "title": "Kapolsek Parigi Pantau Penyaluran Makan Bergizi Gratis di Desa Karangjaladri - polres pangandaran",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2tkQkItZFV1R28ySUpOSlFJdXNPRFo1azJKQW9INnhtRHN1eGhKcmIwR3hmTl8tMVdGTXB4emtDaVdfMEFEcXpGNHVTOEl2NVFkOUpEaHE5NFZiRGJrU3JnenpzTzJNZ3ZTNWx1VkdWZEVRY05VcHdQZGc0TlRNLXJrNlc0UmY2dU8zb0hrY2EzdVlEWUNRdkk2cDB3eTYxMGpKS1NNa1RxdkVkWl80Y3VRV2dWaXg4UFNMSEROeTVLd2V3UFE",
+    "source": "polres pangandaran",
+    "pub_date": "2026-12-17T05:28:25+00:00",
+    "desc": "Kapolsek Parigi Pantau Penyaluran Makan Bergizi Gratis di Desa Karangjaladri&nbsp;&nbsp;polres pangandaran",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "b16b992a54e5",
+    "title": "248 Manajer KDMP Ditempatkan di Boyolali, Baru 220 Unit yang Beroperasi - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1JUaFhSTlhJTU1BUTVHS0tlbWlhaUxkaUE1OUV6bGk3djJvT3dpc1k0RHh5a094dHI5dGZXZHJvaXZSNV8wRVBpeFFOb2JSekxCM2pMbGlmUkxUeER2OGcxQ183RFY2R1JvWDZ4MWxmUi1NOTVHaVVqN2Zvc2lGUU1YcEVuS1BlVE53VVJZTUVTbTZMUFZGUklIWlRteWtZT2tlZXYtOHVpLUNIY1Q0cUt6bkxVNWhhMUdQNWNyMjBRZw",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T05:13:00+00:00",
+    "desc": "248 Manajer KDMP Ditempatkan di Boyolali, Baru 220 Unit yang Beroperasi&nbsp;&nbsp;Kompas.com",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
+    "id": "cc0b7e44d622",
+    "title": "SPPG Badean Bondowoso Hentikan Operasional Sementara, Tunggu Petunjuk BGN untuk 2027 - buletin.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1hkLWNPUWxvS0YwbzBRUmZjMktHMzF4T1Nna0x2dTkxcEI4Z0VFSXZfXzVMVmd3VWNrNERPZ3dXeFdVczVNSW9vdW93cWV1MUthU3JOdmRsS1Q2enoxdHNQR1A1a3lzOFh0Sl9XcUJlUXNNZEN3d0pscGpRbXA5eGU1VnRZZTdEZ25xaENoOHhIc0FzVEV2aEVaTncwT3NqZktYdXd0RjM2UQ",
+    "source": "buletin.co.id",
+    "pub_date": "2026-12-17T05:10:19+00:00",
+    "desc": "SPPG Badean Bondowoso Hentikan Operasional Sementara, Tunggu Petunjuk BGN untuk 2027&nbsp;&nbsp;buletin.co.id",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
     "id": "cc4c06274c69",
     "title": "Babinsa Kawal MBG, Ribuan Porsi Makanan Disalurkan di Baturetno - LintasJatimNews.com",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHlsNk1zQTFCa0ZOMUlQaGVSWDRwSGc3WXJlYnBycTZvTG4tWWdxNUdWcUNTOEJKbkFjY21oV1lYR3BUWFVWUlhwc2gzRkR0Rlcwanp4Z2twTmRsRkUxMGl4cVZBTnA3cU52ZFFFV2JFVndVcmZycHlvRFZ3cVl3cUdyeVlmTEw5dG1iLVJqYTQ1MWRDQTFFbWtyZ1BFaTd2QTBGSA",
@@ -8,6 +518,26 @@
     "desc": "Babinsa Kawal MBG, Ribuan Porsi Makanan Disalurkan di Baturetno&nbsp;&nbsp;LintasJatimNews.com",
     "topic": "mbg",
     "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "0eaeaa2cf2aa",
+    "title": "Babinsa Serka Salmiah Kawal Distribusi MBG untuk Balita di Sukamulya, Pastikan Nutrisi Anak Tepat Sasaran - Jejaring 09.com",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZktMcXZodkpFb2FLaDl3ckJFLVI1ODZ2eEhKQlprTEc3SEhneS04R3NRVWRla051M3BjWFlsdFFiZmhFTzNCVzRhQWQ5YnBBdldXemRfODI3SGhsWXREYjZwVWlfOHcxYl9BOTdzX0RMdXhSd053NmxxWndXOUlkcWFlZS1TUzVZWmRRaGY5Qmw3NVZVeW1ZbEtGc2d2NnlhdnFUa1FKbU9CQnhZTUF1VkZTWHpfcXExMFVHZWZmVk5kOG5CZUJnWVo5SlI1X09PalhwMVRn",
+    "source": "Jejaring 09.com",
+    "pub_date": "2026-12-17T04:56:47+00:00",
+    "desc": "Babinsa Serka Salmiah Kawal Distribusi MBG untuk Balita di Sukamulya, Pastikan Nutrisi Anak Tepat Sasaran&nbsp;&nbsp;Jejaring 09.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "cfdada766e9a",
+    "title": "[HOAKS] - PRESIDEN PRABOWO MAU TUTUP WARUNG KELONTONG DI DESA DEMI KOPDES - Jala Hoaks",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVnVyNHh5SGpMOWRDOWp4eGlLMFgyWXRtUWh5UXYzcDd4bnE0M2JsV2d2TXd0UG1ILUdVZ1dNTnRmbmZHaE04dlFVRy1kMEc4QzJncVFsc0VMNlRvRUFiWGFwZ1pVVWdaaVNqVE1HS2RhUzRMUlQteV9zTW5hSXE4RDhjekJVVWFiRW5kTUN3R2l3OHR1Uk1yVUR5bU1qUFJUVUpia0Q4eDVqbTgwY211T3VIUDdfc0xWTzlFRHc0NUktYzJC",
+    "source": "Jala Hoaks",
+    "pub_date": "2026-12-17T04:52:52+00:00",
+    "desc": "[HOAKS] - PRESIDEN PRABOWO MAU TUTUP WARUNG KELONTONG DI DESA DEMI KOPDES&nbsp;&nbsp;Jala Hoaks",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
   },
   {
     "id": "72fe10ce72ca",
@@ -66,6 +596,16 @@
     "source": "LintasJatimNews.com",
     "pub_date": "2026-12-17T03:46:05+00:00",
     "desc": "Kawal MBG Untuk Balita dan Ibu Hamil, Babinsa Purwosari Pastikan Distribusi Berjalan Aman dan Tepat Sasaran&nbsp;&nbsp;LintasJatimNews.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "1f37d002d247",
+    "title": "Babinsa Kesamben Dampingi Penyaluran Makan Bergizi Gratis untuk Lansia - Indragirione.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUptM0xrVHRFM3RHalcwVU54X3VSM2NicFV6eHBWcGN0MGs1T3dsWERWLVp1dk9RMGhCYmNOX0Z5NEgyeDlxUTRqbUpiSnUzRks4QTlGdU1TcmNfTktvSUpnRGpfTFQyYkhhdkdldmsyZ01Tb3VNaWFRd0M5dW05VzcwYlJWendlcnJvbm5KcnZEdmRYMXR3OTNob2xHNlFLNkM3ay0wWDdGYzDSAbABQVVfeXFMUFRwTENMLWNaQUU2VGttdzFPbVZiQXFhYVdERFhUYmVQUmRsaDFYYUJGMkhaa3pQbV9tMWdaV1dCWDFqbkRnaGhnUmVidUFmc1FMMXNpMXMydlI5ZEtRRFpTUTVTOVZjcE1RUk9PN3JWTm50VmlNaWJBMDZhdktCN1BseFFEVFhsNHk3eHRKdVZTSEprQWpKLWZwY1NRTllFdGl6YW1NQkF6WVN0ZEFwaWY",
+    "source": "Indragirione.com",
+    "pub_date": "2026-12-17T03:20:54+00:00",
+    "desc": "Babinsa Kesamben Dampingi Penyaluran Makan Bergizi Gratis untuk Lansia&nbsp;&nbsp;Indragirione.com",
     "topic": "mbg",
     "topic_label": "Makan Bergizi Gratis"
   },
@@ -790,6 +1330,16 @@
     "topic_label": "Koperasi Desa Merah Putih"
   },
   {
+    "id": "579cb1b10961",
+    "title": "Menko Pangan harap 30 ribu KDKMP beroperasi setelah Lebaran 2027 - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGlSQ0tpMnBQVTBfcXViMzBRRzQwWFBwMzFSRnFOZHRRSkZHbzNmWl9scnFJLXdmYXI0aGp4azIzV0Foam9YQURiUTJtbHc2QjRWM0RGTl85ZnltU0RlWGM1YjdReHJMMUh3TXdINDNVNlFKTnFPYldlcmk3WERGWGNpUXIwNDY4THdpdWwyRXEzcXdJdmw2OWx6MG1TaUJaNUZOOXYyMEpKUdIBrAFBVV95cUxQQVF4R3NrcXRBUVJfYWdFUkIxci1DZWI3c1p5cndrZjZrNThTd1UzUnkxOWJacnN6Zl93UzUwenZYTWlHaDBaUnZXM2lsSlFncktRMXg0d1F4NWhwekNWcThnSG01d1RtbEF0TXptaDBEbzlkWmZTaXRVS1NsejcwVDBvU2hodWRfdmtfV0phZkhkcjVJaFVrN0d4QWU4bE9sU3Z5c3djRlhCcVlF",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-16T07:28:13+00:00",
+    "desc": "Menko Pangan harap 30 ribu KDKMP beroperasi setelah Lebaran 2027&nbsp;&nbsp;ANTARA News",
+    "topic": "kopdes",
+    "topic_label": "Koperasi Desa Merah Putih"
+  },
+  {
     "id": "2a11f78f6b75",
     "title": "Eks Pejabat BGN Didakwa Rugikan Negara Rp 863,8 M di Kasus Motor Listrik MBG - RM.ID",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTRmUktLSUJsTWtDRzNwcXEtYU5LSTdjWG4xd1djNTRzR194M2hmYTVXcF9oS3BESVppckVFc1NLdFpmX3BVXzBQYXo0ckFvaGZDaVptZW9pUW12TzZoT2RSOWxGUGo1aEdpMW11emlpa1RFU2g2bS1IRWpfMmpkTWhqWVRzMUJxMUJuLWpKTFBJRGZxakpZVmZ0MlJaOTBEV0NZQkd5MVY4QUJvNnI5LUhhWXRXY3dJ",
@@ -1286,6 +1836,16 @@
     "source": "Liputan6.com",
     "pub_date": "2026-12-15T17:02:25+00:00",
     "desc": "Pengawasan MBG, Menjamin Keamanan Pangan dan Melindungi Penerima Manfaat&nbsp;&nbsp;Liputan6.com",
+    "topic": "mbg",
+    "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "2f6c438dcba7",
+    "title": "[HOAKS] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG - Kementerian Komunikasi dan Digital",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVlhNVAtN2xHalZReXpmX3VwV05Ra1BScjlBaTlfTS1ieDR3cHJIQ1F4UXJvMVlzX3d2TTFpRTFmY29WdGRSbG9NQzAxMjlEYk92Skp6MlZjRU53NVhEZURvVWNpeWkwNEszTzMzaWxYNUVKenF1ZTFzQ2NURGpkY3k1Y0JqaVhfWmwyenFHeFBZTHhzcUVBWkNvMlVmeVpGTDhhX043TjIyaldtYXFRLQ",
+    "source": "Kementerian Komunikasi dan Digital",
+    "pub_date": "2026-12-15T16:02:00+00:00",
+    "desc": "[HOAKS] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG&nbsp;&nbsp;Kementerian Komunikasi dan Digital",
     "topic": "mbg",
     "topic_label": "Makan Bergizi Gratis"
   },
@@ -3128,6 +3688,16 @@
     "desc": "Dapur MBG Senggarang Tanjungpinang Langgar SOP, Operasional Terancam Dihentikan Sementara&nbsp;&nbsp;Gotvnews",
     "topic": "mbg",
     "topic_label": "Makan Bergizi Gratis"
+  },
+  {
+    "id": "f8f24a4b2e93",
+    "title": "Sidak Satgas MBG Kabupaten Cirebon Di Kecamatan Tengah Tani, Temukan Empat Dapur SPPG Tidak Mengantongi SLHS - Suara Indonesia News",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMUtaRzZCTklHcENsaXZyR0tXc0JEdHhLTVdjVFA4N0dGS2didzhBREdJWFh1cHdFVEdaUC1FVkJlejJfOUVzQ3N3LWc2Umd3ci1adkJ2UzUxbi0ydHNEMlZLeHFzdGoxdjlQaDRhQW5wYjVQZGhXNzJMdlg5VS1ObDI3N0FYOGVCYUxTczNrYmZ1em5ROUFKakRWbTFIWUtFVFlQY3J3dGItLTd1dDdmMzQ4WXVBcE0ySmhPT211dHo5c2JXRy1UZ2xNNXp0SHE1U1ZWMUZ2MU9MYjdo",
+    "source": "Suara Indonesia News",
+    "pub_date": "2026-12-14T03:02:32+00:00",
+    "desc": "Sidak Satgas MBG Kabupaten Cirebon Di Kecamatan Tengah Tani, Temukan Empat Dapur SPPG Tidak Mengantongi SLHS&nbsp;&nbsp;Suara Indonesia News",
+    "topic": "sppg",
+    "topic_label": "SPPG"
   },
   {
     "id": "4fe8f84be9c4",
